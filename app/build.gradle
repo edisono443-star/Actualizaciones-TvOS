@@ -13,8 +13,8 @@ android {
         applicationId providers.gradleProperty('launcherApplicationId').getOrElse('com.gathin.tvhome')
         minSdk 21
         targetSdk 34
-        versionCode 10000
-        versionName '2.2.37'
+        versionCode 10001
+        versionName '2.2.38'
         multiDexEnabled true
         vectorDrawables.useSupportLibrary = true
         ndk {
@@ -23,6 +23,12 @@ android {
     }
 
     signingConfigs {
+        debug {
+            storeFile file('keystore/debug.keystore')
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
         release {
             storeFile file('../TVOS-release.jks')
             storePassword 'edisono443'
