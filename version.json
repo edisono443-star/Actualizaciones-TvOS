@@ -1,0 +1,9 @@
+{
+  "versionCode": 10000,
+  "versionName": "2.2.37",
+  "dia_publicacion": "Martes",
+  "fecha_publicacion": "08/12/2026",
+  "hora_publicacion": "20:00",
+  "novedades": "Corrección definitiva de versionCode a 10000 para evitar el error INSTALL_FAILED_VERSION_DOWNGRADE, integración de todas las características de TVOS v2.2.37 y optimización extrema para TV.",
+  "url": "https://github.com/edisono443-star/Actualizaciones-TvOS/releases/download/v2.2.37/app-release.apk"
+}
